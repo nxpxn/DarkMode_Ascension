@@ -1,0 +1,6 @@
+CHANGES (2026-07-15)
+- Added Ascension custom frame elements to DMFrames table in data.lua.
+- Set default color mode for themes to Darker+ (index 4) across settings.lua, data.lua, and core.lua.
+- Disabled grayscale (DESATURATE) by default across settings.lua, data.lua, and core.lua.
+- Created AscensionElements.txt to keep track of added Ascension elements.
+- Added CoATalentFrame, CoATalenFrame (typo version), and related sub-elements (NineSlice, PointsBar, Tabs) to DMFrames in data.lua and tracked them in AscensionElements.txt.
