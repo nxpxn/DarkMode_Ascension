@@ -1,7 +1,12 @@
-# DarkMode - Ascension
+# DarkMode - 3.3.5
 
 ## Overview
-This is a fork of the [DarkMode](https://github.com/d4kir92/DarkMode) AddOn originally created by D4KIR. This fork is tailored specifically for **Project Ascension (3.3.5a Client)**. 
+This is a fork of the [DarkMode](https://github.com/d4kir92/DarkMode) AddOn originally created by D4KIR. This fork was originally tailored specifically for **Project Ascension (3.3.5a Client)** but has been modified for various builds using 3.3.5.
+
+Works on the following but still in development for:
+1. Grimfall
+2. OctoWow
+3. Pending Blizz Announcement 2026
 
 **DarkMode** is an AddOn that dynamically darkens your UI frames to give you a sleek, modern, and dark-themed interface. This customized version includes support for the custom frames and UI elements added by Project Ascension.
 
